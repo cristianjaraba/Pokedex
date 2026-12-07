@@ -4,6 +4,8 @@ A responsive Pokédex web app built with vanilla HTML, CSS and JavaScript. It lo
 
 Built as a project for the [Developer Akademie](https://developerakademie.com/).
 
+**🔗 Live demo:** https://cristianjaraba.github.io/Pokedex/
+
 ![Pokédex screenshot](assets/images/pokedex.jpg)
 
 ## Features
